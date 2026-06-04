@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Auth Service",
+  "description": "Enterprise-grade user registration and authentication service with secure password handling and global telemetry error tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
